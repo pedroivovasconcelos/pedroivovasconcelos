@@ -17,13 +17,31 @@ Belo Horizonte, Brazil
 
 Previously at CI&T, I helped reduce Snowflake storage by **about 60%** and PostgreSQL query latency by **up to 90%** on a global data platform. I also built Azure/Databricks pipelines supporting a computer vision workload.
 
-## Selected projects
+## Project showcase
 
-| Project | What to look at |
-| --- | --- |
-| [**Quantorin AI**](https://quantorin-ai.vercel.app/) | Independent applied AI showcase exploring agent workflows and evaluation. |
-| [**MinewBLE**](https://github.com/pedroivovasconcelos/MinewBLE) | A fall-detection prototype using BLE telemetry, AWS IoT, Lambda, and DynamoDB. |
-| [**Work & Slop Games**](https://workslop-games.vercel.app/) | A browser game showcase and a look at my work beyond data platforms. |
+A selection from early academic prototypes to browser apps and applied AI. The cards are illustrated covers; each opens the site or source.
+
+### Web demos & portfolio
+
+<p>
+  <a href="https://quantorin-ai.vercel.app/"><img src="./assets/showcase/quantorin-ai.svg" width="290" alt="Quantorin AI — Agent workflows and evaluation, web showcase"></a>
+  <a href="https://workslop-games.vercel.app/"><img src="./assets/showcase/workslop.svg" width="290" alt="Work &amp; Slop Games — Browser games and interactive 3D, browser demo"></a>
+</p>
+
+<p>
+  <a href="https://pedroivovasconcelos.github.io/"><img src="./assets/showcase/portfolio.svg" width="290" alt="Personal Portfolio — Experience, case studies and résumé, website"></a>
+</p>
+
+### Earlier work & prototypes
+
+<p>
+  <a href="https://github.com/pedroivovasconcelos/MinewBLE"><img src="./assets/showcase/minewble.svg" width="290" alt="MinewBLE — BLE telemetry and fall detection, iot prototype"></a>
+  <a href="https://github.com/pedroivovasconcelos/SpaceInavders"><img src="./assets/showcase/space-invaders.svg" width="290" alt="Space Invaders — Python, Pygame and UDP events, academic archive · 2019"></a>
+</p>
+
+<p>
+  <a href="https://github.com/pedroivovasconcelos/CarPlatooning"><img src="./assets/showcase/car-platooning.svg" width="290" alt="CarPlatooning — Vehicle convoy simulation in CARLA, academic archive"></a>
+</p>
 
 ## Core stack
 
