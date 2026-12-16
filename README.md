@@ -4,6 +4,8 @@
 
 I build Snowflake data platforms and help teams use AI on production data without expanding who can access it. At Playlist, I work on platform reliability, AI-assisted incident response, and governed access for LLMs.
 
+I’m interested in forward-deployed AI engineering and technical consulting, helping teams take AI systems from discovery to production.
+
 [**Portfolio**](https://pedroivovasconcelos.github.io/) · [**Résumé**](https://pedroivovasconcelos.github.io/resume/) · [**LinkedIn**](https://www.linkedin.com/in/pedro-ivo-vasconcelos-bb4632a5/)  
 Belo Horizonte, Brazil
 
