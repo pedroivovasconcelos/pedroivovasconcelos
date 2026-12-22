@@ -1,3 +1,5 @@
+<a href="https://pedroivovasconcelos.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/banner-dark.svg"><img src="./assets/profile/banner-light.svg" width="100%" alt="I keep data platforms on target. Pedro Ivo Vasconcelos, data engineer."></picture></a>
+
 # Pedro Ivo Vasconcelos
 
 **Senior Data Engineer · AI for Data Platforms**
@@ -9,8 +11,6 @@ I’m interested in forward-deployed AI engineering and technical consulting, he
 [**Portfolio**](https://pedroivovasconcelos.github.io/) · [**Résumé**](https://pedroivovasconcelos.github.io/resume/) · [**LinkedIn**](https://www.linkedin.com/in/pedro-ivo-vasconcelos-bb4632a5/)  
 Belo Horizonte, Brazil
 
----
-
 ## What I build
 
 - **AI-assisted incident triage.** At Playlist, I work on Snowflake reliability and AI-assisted investigations. A Snowflake Cortex workflow helps turn multi-hour investigations into root-cause reports in about 30 minutes.
@@ -19,25 +19,61 @@ Belo Horizonte, Brazil
 
 Previously at CI&T, I helped reduce Snowflake storage by **about 60%** and PostgreSQL query latency by **up to 90%** on a global data platform. I also built Azure/Databricks pipelines supporting a computer vision workload.
 
-## Project showcase
+## Things you can open
 
-From early engineering prototypes to web apps and applied AI. Each card opens a demo, portfolio page, or source repository.
+Screenshots of live projects I design and build outside work.
 
-### Web demos & portfolio
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://workslop-games.vercel.app/"><img src="./assets/profile/workslop.webp" width="100%" alt="Four of the games: a desert race, a living village, a bird over Rio and a 3D anatomy viewer"></a>
+      <br><a href="https://workslop-games.vercel.app/"><b>Work &amp; Slop Games</b></a><br>Thirteen 3D games and simulators that open in the browser.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://habitat-os-3d.vercel.app/"><img src="./assets/profile/habitat-os.webp" width="100%" alt="HabitatOS showing the Copan building in 3D"></a>
+      <br><a href="https://habitat-os-3d.vercel.app/"><b>HabitatOS</b></a><br>Visit Niemeyer’s Copan building in 3D, facade and apartments.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sternaway.vercel.app/"><img src="./assets/profile/sternaway.webp" width="100%" alt="SternaWay trip form next to a map"></a>
+      <br><a href="https://sternaway.vercel.app/"><b>SternaWay</b></a><br>A trip planner that drafts a route you can edit.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dioio.vercel.app/"><img src="./assets/profile/dioio.webp" width="100%" alt="Dióio property search page"></a>
+      <br><a href="https://dioio.vercel.app/"><b>Dióio</b></a><br>Property search that shows where each listing came from.
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://quantorin-ai.vercel.app/"><img src="./assets/showcase/quantorin-ai.svg" width="208" alt="Quantorin AI — Agent workflows and evaluation, web showcase"></a>
-  <a href="https://workslop-games.vercel.app/"><img src="./assets/showcase/workslop.svg" width="208" alt="Work &amp; Slop Games — Browser games and interactive 3D, browser demo"></a>
-  <a href="https://pedroivovasconcelos.github.io/"><img src="./assets/showcase/portfolio.svg" width="208" alt="Personal Portfolio — Experience, case studies and résumé, website"></a>
-</p>
+## Where it started
 
-### Prototypes & academic archives
+Public code from my engineering degree and first prototypes. The drawings illustrate the idea behind each one; they are not measured data.
 
-<p>
-  <a href="https://github.com/pedroivovasconcelos/MinewBLE"><img src="./assets/showcase/minewble.svg" width="208" alt="MinewBLE — BLE telemetry and fall detection, IoT prototype"></a>
-  <a href="https://github.com/pedroivovasconcelos/SpaceInavders"><img src="./assets/showcase/space-invaders.svg" width="208" alt="Space Invaders — Python, Pygame and UDP events, academic archive · 2019"></a>
-  <a href="https://github.com/pedroivovasconcelos/CarPlatooning"><img src="./assets/showcase/car-platooning.svg" width="208" alt="CarPlatooning — Vehicle convoy simulation in CARLA, academic archive"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pedroivovasconcelos/laboratorio_de_controle_ii_chuveiro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/shower-dark.svg"><img src="./assets/profile/shower-light.svg" width="100%" alt="Temperature settling on its set point"></picture></a>
+      <br><a href="https://github.com/pedroivovasconcelos/laboratorio_de_controle_ii_chuveiro"><b>Shower controller</b></a><br>A real-time loop in Python that reads and drives a National Instruments board.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pedroivovasconcelos/controledigitalUFMG"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/ph-dark.svg"><img src="./assets/profile/ph-light.svg" width="100%" alt="pH titration curve crossing the neutral point"></picture></a>
+      <br><a href="https://github.com/pedroivovasconcelos/controledigitalUFMG"><b>pH plant control</b></a><br>Notebooks that model a neutralisation plant and design digital controllers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pedroivovasconcelos/MinewBLE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/fall-dark.svg"><img src="./assets/profile/fall-light.svg" width="100%" alt="Acceleration dropping below a threshold before an impact"></picture></a>
+      <br><a href="https://github.com/pedroivovasconcelos/MinewBLE"><b>MinewBLE</b></a><br>An AWS Lambda prototype that reads badge accelerometers and flags a possible fall.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pedroivovasconcelos/CarPlatooning"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/convoy-dark.svg"><img src="./assets/profile/convoy-light.svg" width="100%" alt="Three vehicles keeping their distance"></picture></a>
+      <br><a href="https://github.com/pedroivovasconcelos/CarPlatooning"><b>CarPlatooning</b></a><br>An early graduation-project prototype for vehicle convoys in CARLA.
+    </td>
+  </tr>
+</table>
+
+Also from that time: [Space Invaders](https://github.com/pedroivovasconcelos/SpaceInavders), a 2019 Pygame version where screen, ship and aliens each run in their own thread.
 
 ## Core stack
 
