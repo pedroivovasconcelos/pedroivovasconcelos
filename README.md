@@ -2,7 +2,7 @@
 
 # Pedro Ivo Vasconcelos
 
-**Senior Data Engineer · AI for Data Platforms**
+**Data Engineer · AI for Data Platforms**
 
 I build Snowflake data platforms and help teams use AI on production data without expanding who can access it. At Playlist, I work on platform reliability, AI-assisted incident response, and governed access for LLMs.
 
